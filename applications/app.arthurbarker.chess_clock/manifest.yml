@@ -14,6 +14,8 @@ description: |
   - At zero the clock flashes, the status light blinks red, and the back screen shows who won.
   - Works offline.
 
+  While the app is open, it stays on top of the BUSY session screen.
+
   Set **Minutes** and **Increment** in the app settings.
 controls:
   start: "Starts the game, then passes the turn after each move. After a flag, starts a new game."
